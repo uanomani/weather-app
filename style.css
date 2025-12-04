@@ -1,0 +1,193 @@
+/* ---------- GLOBAL RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ---------- BACKGROUND ---------- */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #9333ea, #ec4899);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #fff;
+}
+
+/* Animate background */
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* ---------- CONTAINER ---------- */
+.app-container {
+    width: 100%;
+    max-width: 500px;
+    backdrop-filter: blur(18px);
+    background: rgba(255, 255, 255, 0.12);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* ---------- HEADER ---------- */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+header p {
+    opacity: 0.85;
+    font-size: 0.95rem;
+}
+
+/* ---------- SEARCH BOX ---------- */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    color: #333;
+}
+
+.search-box button {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(135deg, #06b6d4, #3b82f6);
+    color: white;
+    transition: 0.2s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.search-box button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.search-box button:active {
+    transform: scale(0.97);
+}
+
+/* ---------- MESSAGE ---------- */
+.message {
+    min-height: 20px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    color: #ffdddd;
+}
+
+/* ---------- WEATHER CARD ---------- */
+.weather-card {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    animation: slideUp 0.6s ease;
+}
+
+@keyframes slideUp {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.hidden {
+    display: none;
+}
+
+/* ---------- WEATHER HEADER ---------- */
+.weather-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.weather-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.weather-main img {
+    width: 60px;
+    height: 60px;
+}
+
+.weather-main h3 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+/* ---------- DETAILS GRID ---------- */
+.weather-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.detail {
+    background: rgba(255, 255, 255, 0.25);
+    padding: 12px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.detail .label {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.85;
+}
+
+/* ---------- UPDATED TIME ---------- */
+.updated-time {
+    margin-top: 12px;
+    font-size: 0.75rem;
+    text-align: right;
+    opacity: 0.8;
+}
+
+/* ---------- FOOTER ---------- */
+.footer-text {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #f5d36c;  /* GOLD */
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+

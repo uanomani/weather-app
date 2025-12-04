@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real-time Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Real-time Weather</h1>
+            <p>Get live temperature, wind & more</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="Enter city name (e.g., Kolkata)" 
+                    autocomplete="off"
+                />
+                <button id="search-btn">Search</button>
+            </div>
+
+            <p id="message" class="message"></p>
+
+            <section id="weather-card" class="weather-card hidden">
+                <div class="weather-header">
+                    <div>
+                        <h2 id="city-name"></h2>
+                        <p id="country"></p>
+                    </div>
+                    <div class="weather-main">
+                        <img id="weather-icon" alt="Weather Icon" />
+                        <h3 id="temperature"></h3>
+                    </div>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail">
+                        <span class="label">Condition</span>
+                        <span id="description"></span>
+                    </div>
+                    <div class="detail">
+                        <span class="label">Humidity</span>
+                        <span id="humidity"></span>
+                    </div>
+                    <div class="detail">
+                        <span class="label">Wind Speed</span>
+                        <span id="wind"></span>
+                    </div>
+                    <div class="detail">
+                        <span class="label">Feels Like</span>
+                        <span id="feels-like"></span>
+                    </div>
+                </div>
+
+                <p id="updated-time" class="updated-time"></p>
+            </section>
+        </main>
+
+        <footer>
+            <p class="footer-text">Designed & Developed by <strong>UA Nomani</strong></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
